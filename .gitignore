@@ -1,0 +1,14 @@
+# Dataset (se descarga aparte, ver README)
+SPRSound-main/
+*.zip
+# Resultados intermedios y archivos de trabajo
+_cache/
+_corrida.log
+_generador_notebook.py
+_subir_a_github.sh
+.ipynb_checkpoints/
+# Notebooks y figuras de versiones anteriores
+fuga_de_datos_SPRSound.ipynb
+clasificacion_por_evento_SPRSound.ipynb
+ajuste_e_interpretacion_SPRSound.ipynb
+/*.png
